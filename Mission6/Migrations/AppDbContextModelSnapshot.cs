@@ -8,7 +8,7 @@ using Mission6.Data;
 
 namespace Mission6.Migrations
 {
-    [DbContext(typeof(AppDbContext))]
+    [DbContext(typeof(RenamedContext))]
     partial class AppDbContextModelSnapshot : ModelSnapshot
     {
         protected override void BuildModel(ModelBuilder modelBuilder)

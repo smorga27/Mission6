@@ -7,9 +7,9 @@ namespace Mission6.Controllers
 {
     public class MoviesController : Controller
     {
-        private readonly AppDbContext _context;
+        private readonly RenamedContext _context;
 
-        public MoviesController(AppDbContext context)
+        public MoviesController(RenamedContext context)
         {
             _context = context;
         }

@@ -9,7 +9,7 @@ using Mission6.Data;
 
 namespace Mission6.Migrations
 {
-    [DbContext(typeof(AppDbContext))]
+    [DbContext(typeof(RenamedContext))]
     [Migration("20260219002824_InitialCreate")]
     partial class InitialCreate
     {
